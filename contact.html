@@ -8,14 +8,14 @@
  <title>Contact Us - Cellachrom India</title>
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&family=Orbitron:wght@700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
- <link rel="stylesheet" href="style.css?v=4" />
+ <link rel="stylesheet" href="style.css?v=5" />
  <style>
   .contact-page { padding: 80px 0; }
   .contact-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start; }
   .contact-info h2 { margin-bottom: 16px; }
   .contact-info > p { color: var(--text-light); line-height: 1.7; margin-bottom: 32px; font-size: 0.95rem; }
   .contact-detail { display: flex; gap: 16px; margin-bottom: 28px; align-items: flex-start; }
-  .contact-icon { width: 44px; height: 44px; background: rgba(41,199,197,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--teal); font-size: 1.2rem; flex-shrink: 0; }
+  .contact-icon { width: 44px; height: 44px; background: rgba(31,111,95,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--teal); font-size: 1.2rem; flex-shrink: 0; }
   .contact-detail h4 { font-size: 0.85rem; color: var(--text-light); font-weight: 500; margin-bottom: 4px; }
   .contact-detail p { font-size: 0.93rem; color: var(--text); font-weight: 500; line-height: 1.5; margin: 0; }
   .contact-form-box { background: var(--light-bg); border-radius: 16px; padding: 40px; }
@@ -29,27 +29,12 @@
    transition: border-color 0.2s, box-shadow 0.2s; outline: none;
   }
   .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-   border-color: var(--teal); box-shadow: 0 0 0 3px rgba(41,199,197,0.12);
+   border-color: var(--teal); box-shadow: 0 0 0 3px rgba(31,111,95,0.12);
   }
   .form-group textarea { resize: vertical; min-height: 120px; }
   .form-submit { width: 100%; padding: 14px; background: var(--teal); color: #fff; border: none; border-radius: 7px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: background 0.2s, transform 0.2s; }
   .form-submit:hover { background: var(--teal-dark); transform: translateY(-1px); }
   .hp-field { position: absolute; left: -9999px; top: -9999px; }
-  /* Global offices section */
-  .offices-section { padding: 72px 0; background: var(--dark); }
-  .offices-section h2 { color: #fff; margin-bottom: 12px; }
-  .offices-section .section-eyebrow { color: var(--teal); }
-  .offices-section .section-sub { color: rgba(255,255,255,0.6); margin-bottom: 40px; }
-  .world-map-container { border-radius: 16px; overflow: hidden; border: 1px solid rgba(41,199,197,0.14); box-shadow: 0 24px 64px rgba(0,0,0,0.55); margin-bottom: 40px; }
-  .offices-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
-  .office-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(41,199,197,0.18); border-radius: 12px; padding: 28px; transition: border-color 0.2s, background 0.2s; }
-  .office-card:hover { border-color: rgba(41,199,197,0.45); background: rgba(41,199,197,0.05); }
-  .office-card h3 { color: var(--teal); font-size: 1rem; margin-bottom: 16px; }
-  .office-info { font-size: 0.86rem; line-height: 1.7; }
-  .office-info p { color: rgba(255,255,255,0.65); margin-bottom: 8px; }
-  .office-info a { color: var(--teal); text-decoration: none; }
-  .office-info a:hover { text-decoration: underline; }
-  .office-flag { font-size: 1.4rem; margin-bottom: 12px; }
   @media (max-width: 900px) {
    .contact-layout { grid-template-columns: 1fr; }
    .form-row { grid-template-columns: 1fr; }
@@ -62,40 +47,48 @@
  <header id="site-header">
   <div class="header-inner">
    <a class="logo" href="index.html" aria-label="Cellachrom India home"><span class="logo-wordmark" aria-hidden="true"><span class="logo-main">CELLACHROM</span><sup class="logo-mark">TM</sup><span class="logo-region">INDIA</span></span></a>
+
    <nav class="main-nav">
     <ul>
      <li class="has-dropdown">
       <a href="index.html">Home <span class="arrow">&#9660;</span></a>
       <ul class="dropdown">
-       <li><a href="index.html#who-we-are">Who Are We</a></li>
+       <li><a href="index.html#who-we-are">Who We Are</a></li>
        <li><a href="index.html#products">Our Products</a></li>
+       <li><a href="index.html#product-list">Product List</a></li>
        <li><a href="index.html#accreditation">Accreditation</a></li>
        <li><a href="index.html#global-presence">Global Presence</a></li>
-       <li><a href="index.html#product-list">Product List</a></li>
       </ul>
      </li>
      <li class="has-dropdown">
       <a href="company.html">About Us <span class="arrow">&#9660;</span></a>
       <ul class="dropdown">
-       <li><a href="company.html#vision">Vision &amp; Mission</a></li>
-       <li><a href="company.html#korea-affiliation">CellaChrom Korea</a></li>
-       <li><a href="company.html#director">Director Message</a></li>
-       <li><a href="company.html#core-values">Core Values</a></li>
+       <li><a href="company.html#who-we-are">Cellachrom India</a></li>
+       <li><a href="company.html#mission-vision">Mission, Vision &amp; Values</a></li>
+       <li><a href="company.html#history">Our History</a></li>
+       <li><a href="company.html#director">Director's Message</a></li>
+       <li><a href="company.html#why-cellachrom">Why Cellachrom</a></li>
       </ul>
      </li>
      <li class="has-dropdown">
       <a href="products.html">Products <span class="arrow">&#9660;</span></a>
       <ul class="dropdown mega-dropdown">
        <li class="mega-col">
-        <a class="mega-col-title" href="chiral-columns.html">Chiral Columns</a>
+        <a class="mega-col-title" href="chiral-columns.html#cellulosil">CelluloSil&#174; / AmyloSil&#174;</a>
         <ul class="mega-sub">
          <li><a href="chiral-columns.html#cellulosil">CelluloSil<sup>&#174;</sup></a></li>
          <li><a href="chiral-columns.html#amylosil">AmyloSil<sup>&#174;</sup></a></li>
-         <li><a href="chiral-columns.html#crownsil">CrownSil<sup>&#174;</sup></a></li>
         </ul>
        </li>
        <li class="mega-col">
-        <a class="mega-col-title" href="general-columns.html">Achiral Columns</a>
+        <a class="mega-col-title" href="chiral-columns.html#crownsil">CrownSil&#8482;</a>
+        <ul class="mega-sub">
+         <li><a href="chiral-columns.html#crownsil">CrownSil-R(+) / S(-)</a></li>
+         <li><a href="chiral-columns.html#crownsil">CrownSil-R(+) / S(-) ME</a></li>
+        </ul>
+       </li>
+       <li class="mega-col">
+        <a class="mega-col-title" href="general-columns.html">General Columns</a>
         <ul class="mega-sub">
          <li><a href="general-columns.html#reverse-phase">Reverse Phase (C18, C8, C4)</a></li>
          <li><a href="general-columns.html#normal-phase">Normal Phase (APS, Sil)</a></li>
@@ -104,15 +97,8 @@
        <li class="mega-col">
         <a class="mega-col-title" href="guard-columns.html">Guard Columns</a>
         <ul class="mega-sub">
-         <li><a href="guard-columns.html">Guard Tube</a></li>
-         <li><a href="guard-columns.html">Cartridge Holder</a></li>
-        </ul>
-       </li>
-       <li class="mega-col">
-        <a class="mega-col-title" href="technical-support.html#screening">SFC / Preparative</a>
-        <ul class="mega-sub">
-         <li><a href="technical-support.html#screening">Preparative SFC</a></li>
-         <li><a href="https://www.sepu.top/coa_form_overseas/" target="_blank" rel="noopener">CoA Search &#8599;</a></li>
+         <li><a href="guard-columns.html">Guard Column</a></li>
+         <li><a href="guard-columns.html">Guard Column Holder</a></li>
         </ul>
        </li>
       </ul>
@@ -129,46 +115,35 @@
       </ul>
      </li>
      <li class="has-dropdown">
-      <a href="notice.html">News &amp; Events <span class="arrow">&#9660;</span></a>
+      <a href="contact.html">Contact Us <span class="arrow">&#9660;</span></a>
       <ul class="dropdown">
-       <li><a href="notice.html#india-opening">India Opening</a></li>
-       <li><a href="notice.html#international">International Events</a></li>
-       <li><a href="notice.html#local">Local Events</a></li>
-       <li><a href="notice.html#collaborations">Collaborations</a></li>
-       <li><a href="notice.html#partners">Partners</a></li>
-      </ul>
-     </li>
-     <li class="has-dropdown">
-      <a href="contact.html" class="active">Contact Us <span class="arrow">&#9660;</span></a>
-      <ul class="dropdown">
-       <li><a href="contact.html#india">India</a></li>
-       <li><a href="contact.html#korea">Korea (HQ)</a></li>
-       <li><a href="contact.html#us">United States</a></li>
-       <li><a href="contact.html#partners">Global Partners</a></li>
+       <li><a href="contact.html#india">India Office</a></li>
+       <li><a href="contact.html#location">Location Map</a></li>
       </ul>
      </li>
     </ul>
    </nav>
-   <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+
+   <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+   </button>
   </div>
+
   <nav class="mobile-nav" id="mobile-nav">
    <ul>
     <li><a href="index.html">Home</a></li>
     <li><a href="company.html">About Us</a></li>
-    <li class="mobile-dropdown"><button class="mobile-toggle">Products <span class="arrow">&#9660;</span></button>
+    <li class="mobile-dropdown">
+     <button class="mobile-toggle">Products <span class="arrow">&#9660;</span></button>
      <ul class="mobile-submenu">
-      <li><a href="chiral-columns.html" style="font-weight:600">Chiral Columns</a></li>
-      <li><a href="chiral-columns.html#cellulosil" style="padding-left:36px">&#8627; CelluloSil&#174;</a></li>
-      <li><a href="chiral-columns.html#amylosil" style="padding-left:36px">&#8627; AmyloSil&#174;</a></li>
-      <li><a href="chiral-columns.html#crownsil" style="padding-left:36px">&#8627; CrownSil&#174;</a></li>
-      <li><a href="general-columns.html" style="font-weight:600">Achiral Columns</a></li>
-      <li><a href="general-columns.html#reverse-phase" style="padding-left:36px">&#8627; Reverse Phase</a></li>
-      <li><a href="general-columns.html#normal-phase" style="padding-left:36px">&#8627; Normal Phase</a></li>
-      <li><a href="guard-columns.html" style="font-weight:600">Guard Columns</a></li>
+      <li><a href="products.html" style="font-weight:600">All Products</a></li>
+      <li><a href="chiral-columns.html#cellulosil">CelluloSil&#174; / AmyloSil&#174;</a></li>
+      <li><a href="chiral-columns.html#crownsil">CrownSil&#8482;</a></li>
+      <li><a href="general-columns.html">General Columns</a></li>
+      <li><a href="guard-columns.html">Guard Columns</a></li>
      </ul>
     </li>
     <li><a href="technical-support.html">Technical Support</a></li>
-    <li><a href="notice.html">News &amp; Events</a></li>
     <li><a href="contact.html">Contact Us</a></li>
    </ul>
   </nav>
@@ -183,7 +158,7 @@
  </section>
 
  <!-- India Contact + Form -->
- <section id="india" style="background:linear-gradient(135deg,#0e9a98 0%,#1ebdba 40%,#29c7c5 100%);padding:88px 0;position:relative;overflow:hidden;">
+ <section id="india" style="background:linear-gradient(135deg,#174f44 0%,#2a8573 40%,#1f6f5f 100%);padding:88px 0;position:relative;overflow:hidden;">
   <div style="position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,0.07) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;" aria-hidden="true"></div>
   <div class="container" style="position:relative;z-index:1;">
    <div style="display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;">
@@ -191,7 +166,7 @@
     <!-- Left -->
     <div>
      <p style="font-size:0.7rem;letter-spacing:3.5px;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,0.55);margin-bottom:16px;">CONTACT US</p>
-     <h2 style="font-size:2.6rem;font-weight:900;color:#fff;line-height:1.1;margin-bottom:20px;font-family:'Oswald',sans-serif;">Let CellaChrom<br>Solve It For You.</h2>
+     <h2 style="font-size:2.6rem;font-weight:900;color:#fff;line-height:1.1;margin-bottom:20px;font-family:'Oswald',sans-serif;">Let Cellachrom<br>Solve It For You.</h2>
      <p style="color:rgba(255,255,255,0.82);font-size:0.96rem;line-height:1.75;margin-bottom:40px;">Share your inquiry and our expert scientists will respond with the right column, method, or chromatography solution for your challenge.</p>
      <div style="display:flex;flex-direction:column;gap:18px;">
       <a href="mailto:support@cellachrom.in" style="display:inline-flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-size:0.93rem;">
@@ -225,24 +200,24 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
        <div style="margin-bottom:22px;">
         <label for="fname" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">First Name *</label>
-        <input type="text" id="fname" name="first_name" placeholder="John" maxlength="60" autocomplete="given-name" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
+        <input type="text" id="fname" name="first_name" placeholder="John" maxlength="60" autocomplete="given-name" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
        </div>
        <div style="margin-bottom:22px;">
         <label for="lname" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">Last Name *</label>
-        <input type="text" id="lname" name="last_name" placeholder="Smith" maxlength="60" autocomplete="family-name" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
+        <input type="text" id="lname" name="last_name" placeholder="Smith" maxlength="60" autocomplete="family-name" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
        </div>
       </div>
       <div style="margin-bottom:22px;">
        <label for="email" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">Email Address *</label>
-       <input type="email" id="email" name="email" placeholder="john@example.com" maxlength="120" autocomplete="email" inputmode="email" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
+       <input type="email" id="email" name="email" placeholder="john@example.com" maxlength="120" autocomplete="email" inputmode="email" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
       </div>
       <div style="margin-bottom:22px;">
        <label for="org" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">Organization / Company</label>
-       <input type="text" id="org" name="organization" placeholder="University / Company name" maxlength="120" autocomplete="organization" style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
+       <input type="text" id="org" name="organization" placeholder="University / Company name" maxlength="120" autocomplete="organization" style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'"/>
       </div>
       <div style="margin-bottom:22px;">
        <label for="subject" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">Inquiry Type *</label>
-       <select id="subject" name="inquiry_type" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;cursor:pointer;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'">
+       <select id="subject" name="inquiry_type" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;cursor:pointer;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'">
         <option value="">Select an inquiry type</option>
         <option>Product Information &amp; Pricing</option>
         <option>Chiral Screening Service</option>
@@ -255,9 +230,9 @@
       </div>
       <div style="margin-bottom:28px;">
        <label for="message" style="display:block;font-size:0.72rem;font-weight:700;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.2px;">Message *</label>
-       <textarea id="message" name="message" placeholder="Please describe your inquiry, including compound class, application, or any relevant details..." maxlength="3000" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;resize:none;min-height:100px;" onfocus="this.style.borderBottomColor='#29c7c5'" onblur="this.style.borderBottomColor='#e8e8e8'"></textarea>
+       <textarea id="message" name="message" placeholder="Please describe your inquiry, including compound class, application, or any relevant details..." maxlength="3000" required style="width:100%;box-sizing:border-box;border:none;border-bottom:1.5px solid #e8e8e8;padding:9px 0;font-size:0.92rem;color:#1a2e3a;background:transparent;outline:none;font-family:inherit;resize:none;min-height:100px;" onfocus="this.style.borderBottomColor='#1f6f5f'" onblur="this.style.borderBottomColor='#e8e8e8'"></textarea>
       </div>
-      <button type="submit" style="width:100%;padding:15px;background:#29c7c5;color:#fff;border:none;border-radius:10px;font-size:0.96rem;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:0.5px;" onmouseover="this.style.background='#1fa8a6'" onmouseout="this.style.background='#29c7c5'">Send Message</button>
+      <button type="submit" style="width:100%;padding:15px;background:#1f6f5f;color:#fff;border:none;border-radius:10px;font-size:0.96rem;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:0.5px;" onmouseover="this.style.background='#17564a'" onmouseout="this.style.background='#1f6f5f'">Send Message</button>
      </form>
     </div>
 
@@ -266,7 +241,7 @@
  </section>
 
  <!-- Google Maps - India -->
- <section style="padding: 0 0 60px;">
+ <section id="location" style="padding: 64px 0;">
   <div class="container">
    <iframe
     src="https://maps.google.com/maps?q=MIND+SPACE+JUBILEE+HILLS+HYDERABAD&output=embed"
@@ -281,162 +256,50 @@
   </div>
  </section>
 
- <!-- Global Offices -->
- <section class="offices-section">
-  <div class="container">
-   <p class="section-eyebrow" style="text-align:center;">Global Network</p>
-   <h2 style="text-align:center;margin-bottom:8px;">Our Worldwide Offices</h2>
-   <p class="section-sub" style="text-align:center;">CellaChrom operates from Korea, India, and the United States &mdash; with distribution partners across Asia, Europe, and the Middle East.</p>
-
-   <!-- SVG World Map -->
-   <div class="world-map-container">
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;display:block;" aria-hidden="true" focusable="false">
-     <title>Global office locations</title>
-     <!-- Ocean -->
-     <rect width="1000" height="500" fill="#051c26"/>
-     <!-- Subtle grid lines -->
-     <g stroke="rgba(41,199,197,0.06)" stroke-width="0.6">
-      <line x1="0" y1="167" x2="1000" y2="167"/><line x1="0" y1="250" x2="1000" y2="250"/>
-      <line x1="0" y1="333" x2="1000" y2="333"/><line x1="250" y1="0" x2="250" y2="500"/>
-      <line x1="500" y1="0" x2="500" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/>
-     </g>
-     <!-- Continents -->
-     <g fill="#0d3040" stroke="#1a506a" stroke-width="0.8" stroke-linejoin="round">
-      <!-- North America -->
-      <path d="M164,57 L178,44 L230,38 L290,43 L320,65 L338,100 L348,142 L344,175 L328,205 L308,230 L278,252 L254,262 L230,255 L210,240 L192,215 L178,195 L162,180 L148,162 L132,140 L124,118 L126,90 Z"/>
-      <!-- Greenland -->
-      <path d="M338,36 L374,28 L404,34 L416,52 L410,70 L384,78 L356,68 L342,54 Z"/>
-      <!-- South America -->
-      <path d="M228,268 L272,256 L310,262 L328,290 L334,330 L324,375 L304,410 L278,438 L252,428 L232,400 L218,368 L212,325 L214,290 Z"/>
-      <!-- Europe mainland -->
-      <path d="M432,55 L470,48 L514,53 L546,63 L558,82 L548,102 L534,112 L516,110 L498,122 L478,118 L456,102 L440,85 L432,68 Z"/>
-      <!-- UK / Ireland -->
-      <path d="M448,63 L460,58 L470,64 L466,78 L454,79 L446,72 Z"/>
-      <!-- Scandinavia -->
-      <path d="M484,46 L508,40 L530,48 L528,68 L516,74 L498,66 L484,56 Z"/>
-      <!-- Africa -->
-      <path d="M454,118 L526,107 L576,116 L600,148 L606,198 L598,256 L576,306 L542,340 L500,342 L466,312 L448,270 L442,210 L446,160 Z"/>
-      <!-- Arabia -->
-      <path d="M558,128 L602,118 L632,126 L644,162 L636,184 L610,192 L580,176 L558,152 Z"/>
-      <!-- Asia main -->
-      <path d="M546,52 L624,42 L730,46 L820,50 L880,60 L930,80 L946,110 L940,144 L916,165 L884,172 L852,176 L824,172 L796,178 L762,186 L732,196 L702,196 L676,208 L660,195 L638,175 L616,162 L592,148 L570,130 L552,108 L544,82 L544,64 Z"/>
-      <!-- India peninsula -->
-      <path d="M630,182 L670,174 L710,180 L730,202 L728,240 L715,258 L698,262 L678,254 L660,236 L648,210 L636,196 Z"/>
-      <!-- SE Asia / Indochina -->
-      <path d="M754,192 L792,182 L820,192 L826,216 L814,230 L796,230 L774,218 L756,206 Z"/>
-      <!-- Australia -->
-      <path d="M798,308 L862,298 L918,308 L932,346 L924,390 L896,410 L850,408 L808,386 L796,354 L792,322 Z"/>
-      <!-- Japan -->
-      <path d="M860,148 L872,144 L882,150 L878,164 L864,164 L858,156 Z"/>
-     </g>
-     <!-- Animated connection arcs -->
-     <g fill="none" stroke="#29c7c5" stroke-width="1.3" opacity="0.35">
-      <path stroke-dasharray="6 5" d="M294,137 Q492,28 690,215">
-       <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="3s" repeatCount="indefinite"/>
-      </path>
-      <path stroke-dasharray="6 5" d="M690,215 Q771,106 852,148">
-       <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2s" repeatCount="indefinite"/>
-      </path>
-      <path stroke-dasharray="6 5" d="M852,148 Q573,8 294,137">
-       <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="4s" repeatCount="indefinite"/>
-      </path>
-     </g>
-     <!-- USA pin — New York -->
-     <g>
-      <circle cx="294" cy="137" r="6" fill="none" stroke="#29c7c5" stroke-width="1.5">
-       <animate attributeName="r" values="6;26;6" dur="2.4s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="294" cy="137" r="6" fill="none" stroke="#29c7c5" stroke-width="1">
-       <animate attributeName="r" values="6;16;6" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.5;0;0.5" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="294" cy="137" r="5" fill="#29c7c5"/>
-      <circle cx="294" cy="137" r="2.5" fill="#051c26"/>
-      <text x="305" y="133" fill="rgba(255,255,255,0.88)" font-family="'Noto Sans',sans-serif" font-size="11" font-weight="700">USA</text>
-     </g>
-     <!-- India pin — Hyderabad -->
-     <g>
-      <circle cx="690" cy="215" r="6" fill="none" stroke="#29c7c5" stroke-width="1.5">
-       <animate attributeName="r" values="6;26;6" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="690" cy="215" r="6" fill="none" stroke="#29c7c5" stroke-width="1">
-       <animate attributeName="r" values="6;16;6" dur="2.4s" begin="1.5s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.5;0;0.5" dur="2.4s" begin="1.5s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="690" cy="215" r="5" fill="#29c7c5"/>
-      <circle cx="690" cy="215" r="2.5" fill="#051c26"/>
-      <text x="700" y="211" fill="rgba(255,255,255,0.88)" font-family="'Noto Sans',sans-serif" font-size="11" font-weight="700">India</text>
-     </g>
-     <!-- Korea pin — Seoul -->
-     <g>
-      <circle cx="852" cy="148" r="6" fill="none" stroke="#29c7c5" stroke-width="1.5">
-       <animate attributeName="r" values="6;26;6" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="852" cy="148" r="6" fill="none" stroke="#29c7c5" stroke-width="1">
-       <animate attributeName="r" values="6;16;6" dur="2.4s" begin="2.3s" repeatCount="indefinite"/>
-       <animate attributeName="opacity" values="0.5;0;0.5" dur="2.4s" begin="2.3s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="852" cy="148" r="5" fill="#29c7c5"/>
-      <circle cx="852" cy="148" r="2.5" fill="#051c26"/>
-      <text x="862" y="144" fill="rgba(255,255,255,0.88)" font-family="'Noto Sans',sans-serif" font-size="11" font-weight="700">Korea</text>
-     </g>
-     <!-- Connecting lines pin → nearby card -->
-     <line x1="294" y1="145" x2="224" y2="208" stroke="rgba(41,199,197,0.25)" stroke-width="0.9" stroke-dasharray="4 3"/>
-     <line x1="690" y1="223" x2="650" y2="285" stroke="rgba(41,199,197,0.25)" stroke-width="0.9" stroke-dasharray="4 3"/>
-     <line x1="852" y1="156" x2="899" y2="196" stroke="rgba(41,199,197,0.25)" stroke-width="0.9" stroke-dasharray="4 3"/>
-     <!-- USA info card — Atlantic, beside North America -->
-     <g>
-      <rect x="14" y="173" width="210" height="122" rx="7" fill="rgba(4,22,34,0.94)" stroke="rgba(41,199,197,0.32)" stroke-width="1"/>
-      <text x="27" y="192" fill="#29c7c5" font-size="10" font-weight="700" font-family="'Noto Sans',sans-serif">&#127482;&#127480; CellaChrom LLC — USA</text>
-      <text x="27" y="210" fill="rgba(255,255,255,0.58)" font-size="9" font-family="'Noto Sans',sans-serif">325 W 38th St, Suite 1503</text>
-      <text x="27" y="225" fill="rgba(255,255,255,0.58)" font-size="9" font-family="'Noto Sans',sans-serif">New York, NY 10018</text>
-      <text x="27" y="242" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">katherine@cellachrom.com</text>
-      <text x="27" y="257" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">sjkim@cellachrom.com</text>
-     </g>
-     <!-- India info card — Indian Ocean, below India pin -->
-     <g>
-      <rect x="540" y="283" width="222" height="130" rx="7" fill="rgba(4,22,34,0.94)" stroke="rgba(41,199,197,0.32)" stroke-width="1"/>
-      <text x="554" y="302" fill="#29c7c5" font-size="10" font-weight="700" font-family="'Noto Sans',sans-serif">&#127470;&#127475; Cellachrom India</text>
-      <text x="554" y="319" fill="rgba(255,255,255,0.45)" font-size="8.5" font-family="'Noto Sans',sans-serif">Official India Representative</text>
-      <text x="554" y="335" fill="rgba(255,255,255,0.58)" font-size="9" font-family="'Noto Sans',sans-serif">Mind Space, Jubilee Hills</text>
-      <text x="554" y="350" fill="rgba(255,255,255,0.58)" font-size="9" font-family="'Noto Sans',sans-serif">Hyderabad-500033, India</text>
-      <text x="554" y="367" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">support@cellachrom.in</text>
-      <text x="554" y="383" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">+91-8590960238</text>
-     </g>
-     <!-- Korea info card — below Korea pin, Pacific area -->
-     <g>
-      <rect x="812" y="194" width="178" height="130" rx="7" fill="rgba(4,22,34,0.94)" stroke="rgba(41,199,197,0.32)" stroke-width="1"/>
-      <text x="823" y="213" fill="#29c7c5" font-size="10" font-weight="700" font-family="'Noto Sans',sans-serif">&#127472;&#127479; CellaChrom Korea</text>
-      <text x="823" y="229" fill="rgba(255,255,255,0.45)" font-size="8.5" font-family="'Noto Sans',sans-serif">HQ · Cellionbiomed Inc.</text>
-      <text x="823" y="246" fill="rgba(255,255,255,0.58)" font-size="9" font-family="'Noto Sans',sans-serif">Daejeon, S. Korea 34013</text>
-      <text x="823" y="262" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">support@cellachrom.co.kr</text>
-      <text x="823" y="278" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">sales@cellachrom.co.kr</text>
-      <text x="823" y="294" fill="rgba(255,255,255,0.8)" font-size="9" font-family="'Noto Sans',sans-serif">(+82) 42-936-7030</text>
-     </g>
-     <!-- Partners note -->
-     <text x="500" y="492" text-anchor="middle" fill="rgba(255,255,255,0.25)" font-size="8.5" font-family="'Noto Sans',sans-serif">Distribution partners in China, Europe &amp; UAE — contact Korea HQ for regional inquiries</text>
-    </svg>
-  </div>
- </section>
 
  <footer class="site-footer">
   <div class="container footer-grid">
    <div class="footer-brand">
     <a class="logo footer-logo" href="index.html" aria-label="Cellachrom India home"><span class="logo-wordmark" aria-hidden="true"><span class="logo-main">CELLACHROM</span><sup class="logo-mark">TM</sup><span class="logo-region">INDIA</span></span></a>
-    <p>Cellachrom India &mdash; official representative of<br><strong>Cellion Biomed Inc., Korea</strong></p>
-    <p class="footer-addr">P.NO.9, BUILDING NO.9, SY.NO.64,<br>MIND SPACE, JUBILEE HILLS,<br>HYDERABAD-500033</p>
-    <p style="margin-top:10px;"><a href="https://wa.me/918590960238" target="_blank" rel="noopener" style="color:var(--teal);"><svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366" style="vertical-align:middle;margin-right:5px;flex-shrink:0;" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp: +91-8590960238</a></p>
-    <p style="margin-top:6px;"><a href="mailto:support@cellachrom.in" style="color:var(--teal);">&#9993; support@cellachrom.in</a></p>
-    <p style="margin-top:6px;"><a href="catalogue.pdf" style="color:var(--teal);">&#8681; Download Catalogue (PDF)</a></p>
+    <p><strong class="brand-india">Cellachrom India</strong> &mdash; official representative of<br><strong>Cellion Biomed Inc., Korea</strong></p>
+    <p class="footer-addr">P.NO.9, BUILDING NO.9, SY.NO.64,<br>MIND SPACE, JUBILEE HILLS,<br>HYDERABAD-500033, INDIA</p>
+    <ul class="footer-contact">
+     <li><a href="https://wa.me/918590960238" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp: +91-8590960238</a></li>
+     <li><a href="mailto:support@cellachrom.in">&#9993; support@cellachrom.in</a></li>
+     <li><a href="catalogue.pdf">&#8681; Download Catalogue (PDF)</a></li>
+    </ul>
    </div>
-   <div class="footer-nav-group"><h4>Products</h4><ul><li><a href="chiral-columns.html">Chiral Columns</a></li><li><a href="general-columns.html">Achiral Columns</a></li><li><a href="guard-columns.html">Guard Columns</a></li></ul></div>
-   <div class="footer-nav-group"><h4>Technical Support</h4><ul><li><a href="technical-support.html#method">Method Development</a></li><li><a href="technical-support.html#selection">Column Selection</a></li><li><a href="technical-support.html#screening">Screening Service</a></li><li><a href="technical-support.html#appnotes">Application Notes</a></li></ul></div>
-   <div class="footer-nav-group"><h4>Company</h4><ul><li><a href="company.html">About Us</a></li><li><a href="notice.html">News &amp; Events</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+   <div class="footer-nav-group">
+    <h4>Products</h4>
+    <ul>
+     <li><a href="chiral-columns.html#cellulosil">CelluloSil&#174; / AmyloSil&#174;</a></li>
+     <li><a href="chiral-columns.html#crownsil">CrownSil&#8482;</a></li>
+     <li><a href="general-columns.html">General Columns</a></li>
+     <li><a href="guard-columns.html">Guard Columns</a></li>
+    </ul>
+   </div>
+   <div class="footer-nav-group">
+    <h4>Technical Support</h4>
+    <ul>
+     <li><a href="technical-support.html#method">Method Development</a></li>
+     <li><a href="technical-support.html#selection">Column Selection</a></li>
+     <li><a href="technical-support.html#screening">Screening &amp; Isolation</a></li>
+     <li><a href="technical-support.html#appnotes">Application Notes</a></li>
+    </ul>
+   </div>
+   <div class="footer-nav-group">
+    <h4>Company</h4>
+    <ul>
+     <li><a href="index.html">Home</a></li>
+     <li><a href="company.html">About Us</a></li>
+     <li><a href="products.html">Products</a></li>
+     <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+   </div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2025 Cellachrom India. All rights reserved. | Official representative of Cellion Biomed Inc., Korea</p></div>
+  <div class="footer-bottom">
+   <p>&copy; 2026 Cellachrom India. All rights reserved. | Official representative of Cellion Biomed Inc., Korea</p>
+  </div>
  </footer>
  <script src="main.js"></script>
  <a class="whatsapp-float" href="https://wa.me/918590960238" target="_blank" rel="noopener">
