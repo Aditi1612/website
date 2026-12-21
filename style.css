@@ -2692,3 +2692,51 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 }
 .hero-kr-text { max-width: 660px; }
 .hero.hero-kr h1 { font-size: clamp(2rem, 3.6vw, 3rem); }
+
+/* =========================================================
+ LOGO: match Cellachrom Korea wordmark (green -> teal gradient,
+ light condensed capitals, wide tracking, registered mark)
+ ========================================================= */
+.logo-wordmark,
+.footer-logo .logo-wordmark {
+ align-items: flex-start;
+ gap: 0.42em;
+ font-family: 'Oswald', sans-serif;
+ font-weight: 400;
+ letter-spacing: 0.3em;
+ line-height: 1;
+ background: linear-gradient(90deg, #168b41 0%, #3a9f48 28%, #5fb478 55%, #45abb5 100%);
+ -webkit-background-clip: text;
+ background-clip: text;
+ color: transparent;
+ filter: none;
+}
+.logo-main, .logo-region, .logo-mark,
+.footer-logo .logo-main, .footer-logo .logo-region, .footer-logo .logo-mark {
+ background: none;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+}
+.logo-main, .logo-region { font-size: 2.1rem; }
+.logo-region { font-weight: 500; }
+.logo-mark {
+ font-size: 0.7rem;
+ letter-spacing: 0;
+ transform: translate(-0.55em, 0.05em);
+ margin-right: 0.05em;
+}
+.footer-logo .logo-main, .footer-logo .logo-region { font-size: 1.8rem; }
+.footer-logo .logo-wordmark {
+ background: linear-gradient(90deg, #2fae5c 0%, #5fc488 55%, #5cc0cb 100%);
+ -webkit-background-clip: text;
+ background-clip: text;
+}
+.header-inner .logo:hover .logo-wordmark { transform: none; opacity: 0.85; }
+@media (max-width: 991px) {
+ .header-inner .logo-main, .header-inner .logo-region { font-size: 1.7rem; }
+}
+@media (max-width: 767px) {
+ .header-inner .logo-wordmark { letter-spacing: 0.2em; gap: 0.3em; }
+ .header-inner .logo-main, .header-inner .logo-region { font-size: 1.3rem; }
+ .header-inner .logo-mark { font-size: 0.5rem; }
+}
