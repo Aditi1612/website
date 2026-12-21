@@ -2772,3 +2772,19 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 .nomen-t.n2 th { background: #e4ecfb; color: #2f6fd6; } .nomen-t.n2 th i { background: #2f6fd6; }
 .nomen-t.n3 th { background: #e0f3f3; color: #2a9a9a; } .nomen-t.n3 th i { background: #2a9a9a; }
 @media (max-width: 900px) { .nomen-tables { grid-template-columns: 1fr; } }
+
+/* Mobile: wide data tables scroll inside themselves instead of widening the page */
+@media (max-width: 767px) {
+ .spec-table, .comparison-table, .comp-table, .screening-table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+ }
+}
+
+/* Mobile: justified text leaves large word gaps on narrow screens */
+@media (max-width: 600px) {
+ .who-we-are-text p, .commitment-list li, .company-text p, .director-message > p { text-align: left !important; }
+}
