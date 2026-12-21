@@ -2740,3 +2740,12 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
  .header-inner .logo-main, .header-inner .logo-region { font-size: 1.3rem; }
  .header-inner .logo-mark { font-size: 0.5rem; }
 }
+
+/* Awards: crisp logo tiles (replaces low-resolution awards.png) */
+.awards-grid-kr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1040px; margin: 0 auto; }
+.award-tile { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 28px 20px 24px; text-align: center; transition: border-color 0.25s, box-shadow 0.25s; }
+.award-tile:hover { border-color: var(--teal); box-shadow: 0 10px 28px rgba(31,111,95,0.1); }
+.award-tile img { width: 130px; height: 80px; object-fit: contain; margin: 0 auto 16px; }
+.award-tile p { font-size: 0.92rem; font-weight: 600; color: var(--text); line-height: 1.45; margin: 0; }
+@media (max-width: 991px) { .awards-grid-kr { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .awards-grid-kr { grid-template-columns: 1fr; } }
