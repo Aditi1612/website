@@ -39,10 +39,10 @@
   .appnote-card p { font-size: 0.83rem; color: var(--text-light); line-height: 1.6; margin: 0; }
   .appnote-tag { display: inline-block; background: rgba(31,111,95,0.1); color: var(--teal-dark); border-radius: 4px; padding: 2px 8px; font-size: 0.75rem; font-weight: 600; margin-bottom: 10px; }
   /* User manual box */
-  .manual-box { background: var(--dark); border-radius: 12px; padding: 32px; color: #fff; display: flex; gap: 32px; align-items: center; margin-top: 20px; }
+  .manual-box { background: var(--teal); border-radius: 12px; padding: 32px; color: #fff; display: flex; gap: 32px; align-items: center; margin-top: 20px; }
   .manual-box-icon { font-size: 2.5rem; flex-shrink: 0; }
   .manual-box h4 { color: #fff; margin-bottom: 8px; }
-  .manual-box p { color: rgba(255,255,255,0.6); font-size: 0.9rem; margin: 0 0 16px; }
+  .manual-box p { color: rgba(255,255,255,0.85); font-size: 0.9rem; margin: 0 0 16px; }
   @media (max-width: 900px) { .appnotes-grid { grid-template-columns: 1fr; } .manual-box { flex-direction: column; gap: 16px; } }
  </style>
 </head>
@@ -173,8 +173,8 @@
     <p class="support-section-desc">Our application scientists provide expert guidance on column selection, mobile phase composition, gradient programming, temperature optimisation, and flow rate for your specific application, whether HPLC or SFC. We help you develop robust, validated methods efficiently.</p>
     <ol class="support-steps">
      <li><p><strong>Compound Class Assessment</strong>Determine the functional groups, polarity, and molecular weight of your target compound to narrow down the best column type.</p></li>
-     <li><p><strong>Column Selection</strong>Choose from AmyloSil&#8482;, CelluloSil&#174;, CrownSil&#174; (chiral) or Cellachrom&#8482; C18/C8/Sil (achiral) based on your compound requirements.</p></li>
-     <li><p><strong>Mobile Phase Screening</strong>Screen normal phase (hexane/IPA) or reverse phase (MeOH/water, MeCN/water) conditions. For CrownSil&#174;: use acidic aqueous mobile phase (HClO&#8324; or TFA, pH 1&ndash;2).</p></li>
+     <li><p><strong>Column Selection</strong>Choose from AmyloSil&#174;, CelluloSil&#174;, CrownSil&#8482; (chiral) or Cellachrom&#8482; C18/C8/Sil (achiral) based on your compound requirements.</p></li>
+     <li><p><strong>Mobile Phase Screening</strong>Screen normal phase (hexane/IPA) or reverse phase (MeOH/water, MeCN/water) conditions. For CrownSil&#8482;: use acidic aqueous mobile phase (HClO&#8324; or TFA, pH 1&ndash;2).</p></li>
      <li><p><strong>Gradient Optimisation</strong>Optimise gradient programme, flow rate (typically 1 mL/min), column temperature, and injection volume for best resolution and throughput.</p></li>
      <li><p><strong>Method Transfer &amp; Scale-up</strong>Transfer analytical method to preparative scale for purification and isolation as required.</p></li>
     </ol>
@@ -183,7 +183,7 @@
      <div>
       <h4>User Manual &mdash; Method Development Guide</h4>
       <p>Detailed method development manual covering column selection, mobile phase selection, and troubleshooting guidelines for Cellachrom chiral and achiral columns.</p>
-      <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;">Request Manual &rarr;</a>
+      <a href="contact.html" class="btn btn-white" style="font-size:0.85rem;">Request Manual &rarr;</a>
      </div>
     </div>
    </div>
@@ -200,12 +200,12 @@
       <tr><th>Compound Class</th><th>Recommended Column</th><th>Mode</th><th>Starting Mobile Phase</th></tr>
      </thead>
      <tbody>
-      <tr><td>Primary amines, amino acids, aminoalcohols</td><td>CrownSil&#174; (+) or (-)</td><td>Reverse Phase</td><td>5 mM HClO&#8324; in water / MeCN</td></tr>
-      <tr><td>Amines, alcohols, esters, ketones</td><td>AmyloSil&#8482;-A01 or CelluloSil&#174;-A01</td><td>Normal Phase</td><td>Hexane / IPA (9:1)</td></tr>
-      <tr><td>Compounds requiring unusual solvents (THF, DCM)</td><td>AmyloSil&#8482;-B01 or CelluloSil&#174;-B01</td><td>Normal Phase</td><td>Hexane / THF</td></tr>
-      <tr><td>Compounds not resolved on A01</td><td>AmyloSil&#8482;-A02 or CelluloSil&#174;-A02</td><td>Normal Phase</td><td>Hexane / IPA (9:1)</td></tr>
-      <tr><td>Reversed-phase chiral separation</td><td>AmyloSil&#8482;-A01 (RP) or CelluloSil&#174;-A01 (RP)</td><td>Reverse Phase</td><td>MeOH/water or MeCN/water</td></tr>
-      <tr><td>SFC applications</td><td>AmyloSil&#8482;-A01 (3 &#181;m) or CelluloSil&#174;-A01 (3 &#181;m)</td><td>SFC</td><td>CO&#8322; / MeOH or IPA</td></tr>
+      <tr><td>Primary amines, amino acids, aminoalcohols</td><td>CrownSil&#8482; (+) or (-)</td><td>Reverse Phase</td><td>5 mM HClO&#8324; in water / MeCN</td></tr>
+      <tr><td>Amines, alcohols, esters, ketones</td><td>AmyloSil&#174;-A01 or CelluloSil&#174;-A01</td><td>Normal Phase</td><td>Hexane / IPA (9:1)</td></tr>
+      <tr><td>Compounds requiring unusual solvents (THF, DCM)</td><td>AmyloSil&#174;-B01 or CelluloSil&#174;-B01</td><td>Normal Phase</td><td>Hexane / THF</td></tr>
+      <tr><td>Compounds not resolved on A01</td><td>AmyloSil&#174;-A02 or CelluloSil&#174;-A02</td><td>Normal Phase</td><td>Hexane / IPA (9:1)</td></tr>
+      <tr><td>Reversed-phase chiral separation</td><td>AmyloSil&#174;-A01 (RP) or CelluloSil&#174;-A01 (RP)</td><td>Reverse Phase</td><td>MeOH/water or MeCN/water</td></tr>
+      <tr><td>SFC applications</td><td>AmyloSil&#174;-A01 (3 &#181;m) or CelluloSil&#174;-A01 (3 &#181;m)</td><td>SFC</td><td>CO&#8322; / MeOH or IPA</td></tr>
       <tr><td>General RP-HPLC (achiral)</td><td>CellaChrom-C18</td><td>Reverse Phase</td><td>MeCN/0.1% TFA water</td></tr>
       <tr><td>Polar achiral compounds</td><td>CellaChrom-C8 or CellaChrom-APS</td><td>RP / NP / HILIC</td><td>MeOH/water or MeCN/water</td></tr>
      </tbody>
@@ -256,17 +256,17 @@
      <div class="appnote-card">
       <span class="appnote-tag">Pharmaceutical</span>
       <h4>Chiral Separation of Propranolol</h4>
-      <p>Baseline resolution of propranolol enantiomers on AmyloSil&#8482;-A01. Hexane/IPA (95:5) mobile phase, 1 mL/min, UV 254 nm.</p>
+      <p>Baseline resolution of propranolol enantiomers on AmyloSil&#174;-A01. Hexane/IPA (95:5) mobile phase, 1 mL/min, UV 254 nm.</p>
      </div>
      <div class="appnote-card">
       <span class="appnote-tag">API Analysis</span>
-      <h4>Amino Acid Separation by CrownSil&#174;</h4>
-      <p>Chiral separation of D/L-amino acids using CrownSil&#174; crown acid CSP. 5 mM HClO&#8324; in water/MeCN mobile phase.</p>
+      <h4>Amino Acid Separation by CrownSil&#8482;</h4>
+      <p>Chiral separation of D/L-amino acids using CrownSil&#8482; crown acid CSP. 5 mM HClO&#8324; in water/MeCN mobile phase.</p>
      </div>
      <div class="appnote-card">
       <span class="appnote-tag">Method Screening</span>
       <h4>Two-Column Screening Strategy</h4>
-      <p>Using AmyloSil&#8482;-A01 and CelluloSil&#174;-A01 as a complementary pair to resolve a broad range of racemates in a single screening run.</p>
+      <p>Using AmyloSil&#174;-A01 and CelluloSil&#174;-A01 as a complementary pair to resolve a broad range of racemates in a single screening run.</p>
      </div>
      <div class="appnote-card">
       <span class="appnote-tag">SFC</span>
@@ -291,23 +291,23 @@
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
      <p class="faq-q">What mobile phases are compatible with polysaccharide-based chiral columns?</p>
-     <p class="faq-a">Coated AmyloSil&#8482; and CelluloSil&#174; columns (A-series) are compatible with hexane/isopropanol, hexane/ethanol (normal phase), and methanol/water, acetonitrile/water (reversed phase) systems. Avoid chlorinated solvents and THF in high concentrations. Immobilised columns (B-series) are compatible with all solvents including THF and DCM.</p>
+     <p class="faq-a">Coated AmyloSil&#174; and CelluloSil&#174; columns (A-series) are compatible with hexane/isopropanol, hexane/ethanol (normal phase), and methanol/water, acetonitrile/water (reversed phase) systems. Avoid chlorinated solvents and THF in high concentrations. Immobilised columns (B-series) are compatible with all solvents including THF and DCM.</p>
     </div>
     <div class="faq-item">
-     <p class="faq-q">What mobile phase should I use with CrownSil&#174; crown acid columns?</p>
-     <p class="faq-a">CrownSil&#174; columns require an acidic aqueous mobile phase &mdash; typically perchloric acid (HClO&#8324;) or trifluoroacetic acid (TFA) at pH 1&ndash;2. Operated exclusively in reversed-phase mode. Organic modifiers (MeCN or MeOH) can be used to adjust retention.</p>
+     <p class="faq-q">What mobile phase should I use with CrownSil&#8482; crown acid columns?</p>
+     <p class="faq-a">CrownSil&#8482; columns require an acidic aqueous mobile phase &mdash; typically perchloric acid (HClO&#8324;) or trifluoroacetic acid (TFA) at pH 1&ndash;2. Operated exclusively in reversed-phase mode. Organic modifiers (MeCN or MeOH) can be used to adjust retention.</p>
     </div>
     <div class="faq-item">
      <p class="faq-q">How do I store chiral columns when not in use?</p>
-     <p class="faq-a">Polysaccharide-based columns (AmyloSil&#8482;, CelluloSil&#174;): flush with pure isopropanol and store capped at room temperature away from UV light. For CrownSil&#174;: flush with water/methanol (50:50) and store capped. Never let columns dry out or freeze.</p>
+     <p class="faq-a">Polysaccharide-based columns (AmyloSil&#174;, CelluloSil&#174;): flush with pure isopropanol and store capped at room temperature away from UV light. For CrownSil&#8482;: flush with water/methanol (50:50) and store capped. Never let columns dry out or freeze.</p>
     </div>
     <div class="faq-item">
      <p class="faq-q">Can Cellachrom columns be used with SFC systems?</p>
-     <p class="faq-a">Yes. AmyloSil&#8482;-A01 and CelluloSil&#174;-A01 in 3 &#181;m particle size are specifically recommended for SFC applications. Standard 5 &#181;m columns can also be used for SFC with appropriate system back-pressure (100 bar BPR). Contact us for SFC method development guidance.</p>
+     <p class="faq-a">Yes. AmyloSil&#174;-A01 and CelluloSil&#174;-A01 in 3 &#181;m particle size are specifically recommended for SFC applications. Standard 5 &#181;m columns can also be used for SFC with appropriate system back-pressure (100 bar BPR). Contact us for SFC method development guidance.</p>
     </div>
     <div class="faq-item">
      <p class="faq-q">Are Cellachrom polysaccharide columns compatible with Daicel conditions?</p>
-     <p class="faq-a">Yes. AmyloSil&#8482; and CelluloSil&#174; amylose and cellulose-based columns are compatible with Daicel column conditions. You can typically use the same mobile phase conditions as CHIRALCEL or CHIRALPAK columns from Daicel as starting points.</p>
+     <p class="faq-a">Yes. AmyloSil&#174; and CelluloSil&#174; amylose and cellulose-based columns are compatible with Daicel column conditions. You can typically use the same mobile phase conditions as CHIRALCEL or CHIRALPAK columns from Daicel as starting points.</p>
     </div>
     <div class="faq-item">
      <p class="faq-q">What is the maximum operating pressure for Cellachrom columns?</p>
