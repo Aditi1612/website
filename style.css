@@ -2795,7 +2795,7 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 .footer-logo .logo-wordmark { gap: 0 !important; }
 .logo-mark,
 .header-inner .logo-mark,
-.footer-logo .logo-mark { transform: translateY(0.05em) !important; margin-left: -0.24rem; margin-right: 0.5rem; }
+.footer-logo .logo-mark { transform: translateY(0.05em) !important; margin-left: -0.24rem; margin-right: 0.08rem; }
 @media (max-width: 767px) {
- .header-inner .logo-mark { margin-left: -0.15rem; margin-right: 0.35rem; }
+ .header-inner .logo-mark { margin-left: -0.15rem; margin-right: 0.05rem; }
 }
