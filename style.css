@@ -2788,3 +2788,14 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 @media (max-width: 600px) {
  .who-we-are-text p, .commitment-list li, .company-text p, .director-message > p { text-align: left !important; }
 }
+
+/* Logo: tuck the (R) mark right against CELLACHROM */
+.logo-wordmark,
+.header-inner .logo-wordmark,
+.footer-logo .logo-wordmark { gap: 0 !important; }
+.logo-mark,
+.header-inner .logo-mark,
+.footer-logo .logo-mark { transform: translateY(0.05em) !important; margin-left: -0.24rem; margin-right: 0.5rem; }
+@media (max-width: 767px) {
+ .header-inner .logo-mark { margin-left: -0.15rem; margin-right: 0.35rem; }
+}
