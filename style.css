@@ -2848,3 +2848,5 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 
 /* Home scroller: price line */
 .product-scroll-item .scroll-price { display: block; margin-top: 4px; font-size: 0.85rem; font-weight: 700; color: var(--teal); }
+.price-terms { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; padding: 0; margin: 20px 0 0; }
+.price-terms li { font-size: 0.8rem; font-weight: 600; color: var(--teal); background: #fff; border: 1px solid var(--teal-light); border-radius: 999px; padding: 6px 14px; }
