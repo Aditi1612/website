@@ -400,16 +400,38 @@ if (typingEl) {
  setTimeout(type, 600);
 }
 
-// Smooth active nav link
+// Active nav: highlight the top-level tab for the section this page belongs to,
+// plus the matching item inside its dropdown.
 const currentPath = location.pathname.split('/').pop() || 'index.html';
-document.querySelectorAll('.main-nav a').forEach(a => {
- const href = a.getAttribute('href');
- if (href === currentPath || (currentPath === '' && href === 'index.html')) {
- a.classList.add('active');
- } else {
- a.classList.remove('active');
+const navSections = {
+ 'products.html': 'products.html',
+ 'chiral-columns.html': 'products.html',
+ 'general-columns.html': 'products.html',
+ 'guard-columns.html': 'products.html',
+ 'technical-support.html': 'technical-support.html',
+ 'column-rental.html': 'technical-support.html',
+ 'screening-services.html': 'technical-support.html'
+};
+const currentSection = navSections[currentPath] || currentPath;
+
+function markActiveNav() {
+ const hash = location.hash;
+ document.querySelectorAll('.main-nav > ul > li > a, .mobile-nav > ul > li > a, .mobile-nav .mobile-toggle').forEach(a => {
+  const href = a.getAttribute('href');
+  const isActive = href ? href.split('#')[0] === currentSection
+   : a.closest('.mobile-dropdown') && currentSection === 'products.html';
+  a.classList.toggle('active', !!isActive);
+ });
+ // Dropdown items: exact page + hash match first, else page match on the section title links
+ const subLinks = document.querySelectorAll('.main-nav .dropdown a, .mobile-submenu a');
+ let matches = [...subLinks].filter(a => a.getAttribute('href') === currentPath + hash);
+ if (!matches.length) {
+  matches = [...subLinks].filter(a => a.classList.contains('mega-col-title') && a.getAttribute('href').split('#')[0] === currentPath);
  }
-});
+ subLinks.forEach(a => a.classList.toggle('active', matches.includes(a)));
+}
+markActiveNav();
+window.addEventListener('hashchange', markActiveNav);
 
 // Contact form anti-spam / validation
 const contactForm = document.querySelector('form[data-contact-form]');

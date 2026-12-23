@@ -2799,3 +2799,13 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
 @media (max-width: 767px) {
  .header-inner .logo-mark { margin-left: -0.15rem; margin-right: 0.05rem; }
 }
+
+/* Active page in the nav: dropdown + mobile items */
+.main-nav .dropdown a.active,
+.main-nav .mega-dropdown a.active { color: var(--teal) !important; font-weight: 600; background: var(--teal-light) !important; }
+.main-nav .mega-dropdown .mega-col-title.active { border-bottom-color: var(--teal) !important; }
+.mobile-nav > ul > li > a.active,
+.mobile-nav .mobile-toggle.active,
+.mobile-submenu a.active { color: var(--teal) !important; font-weight: 600; }
+.mobile-nav > ul > li > a.active,
+.mobile-nav .mobile-toggle.active { border-left: 3px solid var(--teal); padding-left: 21px; }
