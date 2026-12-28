@@ -2983,3 +2983,9 @@ body { font-size: 1rem; }
  .header-inner, .top-bar-inner, .hero-slide-inner { max-width: none; padding-left: 56px; padding-right: 56px; }
  .hero-slide-inner { padding-left: 110px; }
 }
+
+/* Page content lines up with the full-width header and hero on wide screens */
+@media (min-width: 992px) {
+ .container { max-width: none; padding-left: 110px; padding-right: 110px; }
+ .header-inner, .top-bar-inner { padding-left: 110px; padding-right: 110px; }
+}
