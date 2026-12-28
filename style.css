@@ -2989,3 +2989,19 @@ body { font-size: 1rem; }
  .container { max-width: none; padding-left: 110px; padding-right: 110px; }
  .header-inner, .top-bar-inner { padding-left: 110px; padding-right: 110px; }
 }
+
+/* Side padding scales with the screen; menu stays on one line on laptop widths */
+.main-nav > ul > li > a { white-space: nowrap; }
+@media (min-width: 992px) {
+ .container, .header-inner, .top-bar-inner { padding-left: clamp(24px, 5.7vw, 110px); padding-right: clamp(24px, 5.7vw, 110px); }
+ .hero-slide-inner { padding-left: clamp(80px, 5.7vw, 110px); padding-right: clamp(80px, 5.7vw, 110px); }
+}
+@media (min-width: 992px) and (max-width: 1399px) {
+ .main-nav > ul > li > a { font-size: 0.8rem; padding: 8px 10px; letter-spacing: 0.02em; }
+ .main-nav > ul > li > a::after { left: 10px; right: 10px; }
+}
+@media (min-width: 992px) and (max-width: 1150px) {
+ .main-nav > ul > li > a { font-size: 0.74rem; padding: 8px 7px; }
+ .main-nav > ul > li > a::after { left: 7px; right: 7px; }
+ .main-nav .arrow { margin-left: 2px; }
+}
