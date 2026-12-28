@@ -2866,3 +2866,114 @@ body, button, input, select, textarea { font-family: 'Montserrat', 'Noto Sans', 
  .price-table td:nth-child(4):not(:last-child) { grid-column: 3; grid-row: 2; font-size: 0.8rem; color: var(--text-light); }
  .price-table td:last-child { grid-column: 4; grid-row: 1 / span 2; text-align: right; }
 }
+
+/* =========================================================
+ FEEDBACK 2026-12-25
+ ========================================================= */
+/* Larger base type, closer to the Korea site */
+html { font-size: 106.25%; }
+body { font-size: 1rem; }
+
+/* Logo: official Cellachrom artwork (Korea green-to-teal) + INDIA */
+.logo { gap: 0.32em; align-items: flex-end; line-height: 1; }
+.logo-img { display: block; height: 30px; width: auto; }
+.logo-india {
+ font-family: 'Bebas Neue', 'Oswald', sans-serif;
+ font-size: 41px;
+ line-height: 0.73;
+ letter-spacing: 0.17em;
+ margin-right: -0.17em;
+ color: #48b2b6;
+ background: linear-gradient(90deg, #4fb4a2 0%, #48b2b6 100%);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+}
+.footer-logo .logo-img { height: 32px; }
+.footer-logo .logo-india { font-size: 44px; }
+.header-inner .logo:hover { opacity: 0.85; }
+@media (max-width: 1100px) {
+ .header-inner .logo-img { height: 24px; }
+ .header-inner .logo-india { font-size: 33px; }
+}
+@media (max-width: 767px) {
+ .header-inner .logo-img { height: 20px; }
+ .header-inner .logo-india { font-size: 27px; }
+}
+
+/* Navigation: Korea-size labels */
+.main-nav > ul > li > a { font-size: 0.9rem; padding: 8px 15px; }
+.main-nav > ul > li > a::after { left: 15px; right: 15px; }
+.dropdown li a, .mega-sub li a { font-size: 0.92rem !important; }
+/* Mega menu: column titles all take two lines so the lists start level */
+.mega-dropdown { min-width: 960px !important; }
+.mega-col { flex: 1 1 0 !important; min-width: 0; }
+.mega-col-title { min-height: calc(2.7em + 14px) !important; display: flex !important; align-items: flex-start; line-height: 1.35 !important; letter-spacing: 1.2px !important; }
+
+/* Section labels: larger and easier to read */
+.section-eyebrow { font-size: 0.92rem; letter-spacing: 2.5px; }
+.hero-kr-eyebrow { font-size: 0.95rem; letter-spacing: 2.5px; }
+
+/* Anchored sections land below the sticky header */
+[id] { scroll-margin-top: 130px; }
+
+/* Home hero slider (3 Korea-site banners) */
+.hero-slider { position: relative; height: 680px; overflow: hidden; background: #174f44; margin-top: 0; }
+.hero-slide {
+ position: absolute; inset: 0;
+ background-size: cover; background-position: center right; background-repeat: no-repeat;
+ opacity: 0; visibility: hidden; transition: opacity 0.9s ease, visibility 0.9s;
+ display: flex; align-items: center;
+}
+.hero-slide::before {
+ content: ''; position: absolute; inset: 0;
+ background: linear-gradient(90deg, rgba(9,40,34,0.88) 0%, rgba(9,40,34,0.62) 38%, rgba(9,40,34,0) 70%);
+}
+.hero-slide.is-active { opacity: 1; visibility: visible; }
+.hero-slide-inner { position: relative; z-index: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 120px 30px 40px; }
+.hero-slide h1, .hero-slide h2 { color: #fff; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.15; margin: 0 0 20px; max-width: 700px; }
+.hero-slide .hero-sub { color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.7; margin: 0 0 36px; max-width: 600px; }
+.hero-slide .hero-btns { justify-content: flex-start; }
+.hero-slide .btn-outline { color: #fff; border-color: rgba(255,255,255,0.8); }
+.hero-slide .btn-outline:hover { background: #fff; color: var(--teal); border-color: #fff; }
+.hero-slide.is-active .hero-slide-inner > * { animation: heroUp 0.8s ease both; }
+.hero-slide.is-active .hero-slide-inner > *:nth-child(2) { animation-delay: 0.1s; }
+.hero-slide.is-active .hero-slide-inner > *:nth-child(3) { animation-delay: 0.2s; }
+.hero-slide.is-active .hero-slide-inner > *:nth-child(4) { animation-delay: 0.3s; }
+@keyframes heroUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.hero-arrow {
+ position: absolute; top: 55%; transform: translateY(-50%); z-index: 2;
+ width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.5);
+ background: rgba(0,0,0,0.18); color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer;
+ display: flex; align-items: center; justify-content: center; padding: 0 0 4px; transition: background 0.2s;
+}
+.hero-arrow:hover { background: rgba(255,255,255,0.25); }
+.hero-prev { left: 16px; }
+.hero-next { right: 16px; }
+.hero-dots { position: absolute; left: 0; right: 0; bottom: 28px; z-index: 2; display: flex; justify-content: center; gap: 10px; }
+.hero-dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,0.5); cursor: pointer; transition: width 0.3s, background 0.3s; }
+.hero-dots button.is-active { width: 28px; border-radius: 5px; background: #fff; }
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } .hero-slide.is-active .hero-slide-inner > * { animation: none; } }
+@media (max-width: 991px) { .hero-slide-inner { padding: 120px 72px 40px; } }
+@media (max-width: 767px) {
+ .hero-slider { height: 600px; }
+ .hero-slide { background-position: 68% center; }
+ .hero-slide::before { background: linear-gradient(180deg, rgba(9,40,34,0.8) 0%, rgba(9,40,34,0.7) 100%); }
+ .hero-slide-inner { padding: 110px 24px 56px; }
+ .hero-slide .hero-sub { font-size: 1rem; }
+ .hero-arrow { display: none; }
+}
+
+/* General HPLC columns: the two category links */
+.category-links { list-style: none; padding: 0; margin: 28px auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: 16px; }
+@media (max-width: 767px) { .category-links { grid-template-columns: 1fr; } }
+.category-links a { display: flex; flex-direction: column; gap: 4px; padding: 16px 26px; border: 1px solid var(--border); border-left: 4px solid var(--teal); border-radius: 10px; background: #fff; color: var(--text); font-weight: 700; font-size: 1.05rem; text-align: left; transition: border-color 0.2s, box-shadow 0.2s; }
+.category-links a:hover { border-color: var(--teal); box-shadow: 0 8px 22px rgba(31,111,95,0.1); }
+.category-links small { font-weight: 500; font-size: 0.85rem; color: var(--text-light); }
+
+/* Footer: tighter columns, no large empty gaps */
+.site-footer { padding-top: 56px; }
+.footer-grid { grid-template-columns: 1.35fr 1fr 1fr 0.8fr; gap: 40px; padding-bottom: 36px; }
+.footer-brand p { margin-bottom: 10px; }
+@media (max-width: 991px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+@media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }

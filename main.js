@@ -433,6 +433,76 @@ function markActiveNav() {
 markActiveNav();
 window.addEventListener('hashchange', markActiveNav);
 
+// Home hero slider (3 slides, auto-advance, dots + arrows, pauses on hover)
+const slider = document.getElementById('hero-slider');
+if (slider) {
+ const slides = [...slider.querySelectorAll('.hero-slide')];
+ const dots = [...slider.querySelectorAll('.hero-dots button')];
+ let current = 0;
+ let timer = 0;
+ const show = i => {
+  current = (i + slides.length) % slides.length;
+  slides.forEach((s, n) => {
+   s.classList.toggle('is-active', n === current);
+   s.setAttribute('aria-hidden', n === current ? 'false' : 'true');
+   s.querySelectorAll('a').forEach(a => (a.tabIndex = n === current ? 0 : -1));
+  });
+  dots.forEach((d, n) => d.classList.toggle('is-active', n === current));
+ };
+ const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const start = () => { if (!reduced) { clearInterval(timer); timer = setInterval(() => show(current + 1), 6000); } };
+ const stop = () => clearInterval(timer);
+ dots.forEach((d, n) => d.addEventListener('click', () => { show(n); start(); }));
+ slider.querySelector('.hero-prev')?.addEventListener('click', () => { show(current - 1); start(); });
+ slider.querySelector('.hero-next')?.addEventListener('click', () => { show(current + 1); start(); });
+ slider.addEventListener('mouseenter', stop);
+ slider.addEventListener('mouseleave', start);
+ slider.addEventListener('focusin', stop);
+ // Swipe on touch screens
+ let touchX = null;
+ slider.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+ slider.addEventListener('touchend', e => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 40) { show(current + (dx < 0 ? 1 : -1)); start(); }
+  touchX = null;
+ });
+ show(0);
+ start();
+}
+
+// Chiral page tabs (CelluloSil / AmyloSil / CrownSil). Nav links use #cellulosil, #amylosil, #crownsil.
+const prodTabBtns = document.querySelectorAll('.prod-tab-btn');
+if (prodTabBtns.length) {
+ const activateProdTab = id => {
+  prodTabBtns.forEach(b => {
+   const on = b.dataset.tab === id;
+   b.classList.toggle('active', on);
+   b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  document.querySelectorAll('.prod-tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + id));
+ };
+ const fromHash = smooth => {
+  const id = location.hash.replace('#', '');
+  if (!id || !document.getElementById('tab-' + id)) return;
+  activateProdTab(id);
+  const target = document.getElementById('product-tabs');
+  if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }));
+ };
+ prodTabBtns.forEach(btn => btn.addEventListener('click', () => {
+  activateProdTab(btn.dataset.tab);
+  history.replaceState(null, '', '#' + btn.dataset.tab);
+  markActiveNav();
+ }));
+ fromHash(false);
+ window.addEventListener('hashchange', () => fromHash(true));
+ // Same-page nav clicks with the hash already in the URL don't fire hashchange: handle them directly
+ document.querySelectorAll('a[href^="chiral-columns.html#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href').split('#')[1];
+  if (location.hash === '#' + id) { e.preventDefault(); fromHash(true); }
+ }));
+}
+
 // Contact form anti-spam / validation
 const contactForm = document.querySelector('form[data-contact-form]');
 if (contactForm) {
