@@ -2977,3 +2977,9 @@ body { font-size: 1rem; }
 .footer-brand p { margin-bottom: 10px; }
 @media (max-width: 991px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
 @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
+
+/* Header, top bar and home hero span the full width (no wide left gap on big screens) */
+@media (min-width: 992px) {
+ .header-inner, .top-bar-inner, .hero-slide-inner { max-width: none; padding-left: 56px; padding-right: 56px; }
+ .hero-slide-inner { padding-left: 110px; }
+}
