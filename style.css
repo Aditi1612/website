@@ -3130,3 +3130,27 @@ body { font-size: 1rem; }
 .overview-link { background: var(--teal-light); border-radius: 10px; padding: 14px 18px; color: var(--text); font-size: 0.92rem; margin: 0 0 8px; }
 .overview-link a { color: var(--teal); font-weight: 700; }
 @media (max-width: 900px) { .chiral-overview .highlights-grid { grid-template-columns: 1fr; } }
+
+/* General HPLC page: category cards with picture, model chips and arrow */
+.category-links { grid-template-columns: repeat(2, minmax(0, 520px)) !important; gap: 22px !important; margin-top: 32px !important; }
+.category-links .cat-card { position: relative; display: flex !important; flex-direction: row !important; align-items: center; gap: 18px !important; padding: 16px 20px 16px 16px !important; border: 1px solid var(--border) !important; border-radius: 16px !important; background: linear-gradient(135deg, #ffffff 0%, #f1f8f5 100%) !important; box-shadow: 0 6px 20px rgba(31,111,95,0.06); overflow: hidden; transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s !important; }
+.category-links .cat-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: linear-gradient(180deg, #1f6f5f, #2fae8f); }
+.category-links .cat-card:hover, .category-links .cat-card:focus-visible { transform: translateY(-4px); border-color: var(--teal) !important; box-shadow: 0 16px 36px rgba(31,111,95,0.16) !important; }
+.cat-img { flex: 0 0 96px; height: 96px; border-radius: 12px; background: #fff; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.cat-img img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.35s; }
+.cat-card:hover .cat-img img { transform: scale(1.08) rotate(-3deg); }
+.cat-text { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cat-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--teal); }
+.cat-text strong { font-size: 1.08rem; line-height: 1.35; color: var(--text); }
+.cat-models { display: flex; flex-wrap: wrap; gap: 6px; }
+.cat-models i { font-style: normal; font-size: 0.78rem; font-weight: 700; color: var(--teal-dark); background: var(--teal-light); border-radius: 100px; padding: 3px 10px; }
+.cat-arrow { flex: 0 0 44px; height: 44px; border-radius: 50%; background: var(--teal); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 14px rgba(31,111,95,0.3); transition: transform 0.25s, background 0.25s; }
+.cat-arrow svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transform: rotate(90deg); }
+.cat-card:hover .cat-arrow { transform: translateY(3px); background: #17564a; }
+@media (max-width: 767px) {
+ .category-links { grid-template-columns: 1fr !important; }
+ .cat-img { flex-basis: 72px; height: 72px; }
+ .cat-arrow { flex-basis: 38px; height: 38px; }
+}
+
+.category-links { margin: -16px auto 48px !important; }
