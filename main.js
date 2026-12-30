@@ -498,8 +498,12 @@ if (prodTabBtns.length) {
  const fromHash = smooth => {
   const id = location.hash.replace('#', '');
   if (!id || !activateProdTab(id)) return;
-  const target = document.getElementById('product-tabs');
-  if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }));
+  // Sub-tab links land on that family's sub-tab bar; family links land on the main tab bar
+  const panel = document.getElementById('tab-' + id);
+  const target = panel.classList.contains('sub-tab-panel')
+   ? panel.closest('.prod-tab-panel').querySelector('.sub-tabs')
+   : document.getElementById('product-tabs');
+  if (target) setTimeout(() => target.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }), 0);
  };
  prodTabBtns.forEach(btn => btn.addEventListener('click', () => {
   activateProdTab(btn.dataset.tab);
