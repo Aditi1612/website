@@ -8,7 +8,7 @@
  <title>Chiral Columns - Cellachrom India</title>
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans:wght@300;400;500;600;700&family=Orbitron:wght@700;900&family=Oswald:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
- <link rel="stylesheet" href="style.css?v=20" />
+ <link rel="stylesheet" href="style.css?v=22" />
  <style>
   .products-page { padding: 80px 0; }
   .product-line { margin-bottom: 72px; }
@@ -137,7 +137,7 @@
       <a href="products.html">Products <span class="arrow">&#9660;</span></a>
       <ul class="dropdown mega-dropdown">
        <li class="mega-col">
-        <a class="mega-col-title" href="chiral-columns.html#cellulosil">Polysaccharide Chiral Columns</a>
+        <a class="mega-col-title" href="chiral-columns.html#polysaccharide">Polysaccharide Chiral Columns</a>
         <ul class="mega-sub">
          <li><a href="chiral-columns.html#cellulosil">CelluloSil<sup>&#174;</sup></a></li>
          <li><a href="chiral-columns.html#amylosil">AmyloSil<sup>&#174;</sup></a></li>
@@ -200,7 +200,7 @@
      <button class="mobile-toggle">Products <span class="arrow">&#9660;</span></button>
      <ul class="mobile-submenu">
       <li><a href="products.html" style="font-weight:600">All Products</a></li>
-      <li><a href="chiral-columns.html#cellulosil">Polysaccharide Chiral Columns</a></li>
+      <li><a href="chiral-columns.html#polysaccharide">Polysaccharide Chiral Columns</a></li>
       <li><a href="chiral-columns.html#crownsil">CrownSil&#8482; Chiral Columns</a></li>
       <li><a href="general-columns.html">General HPLC Columns</a></li>
       <li><a href="guard-columns.html">Guard Columns</a></li>
@@ -450,7 +450,12 @@
    <!-- Product Family Tab Browser -->
    <div class="prod-tabs-wrap" id="product-tabs">
     <div class="prod-tab-headers" role="tablist">
-     <button class="prod-tab-btn active" data-tab="cellulosil" role="tab" aria-selected="true">
+     <button class="prod-tab-btn active" data-tab="polysaccharide" role="tab" aria-selected="true">
+      <div class="tab-color-bar" style="background:linear-gradient(90deg,#1f6f5f 0%,#0e7fd4 100%);"></div>
+      <span class="tab-badge-sm">CelluloSil&#174; &amp; AmyloSil&#174;</span>
+      <span class="tab-product-name">Polysaccharide Chiral Columns</span>
+     </button>
+     <button class="prod-tab-btn" data-tab="cellulosil" role="tab" aria-selected="false">
       <div class="tab-color-bar" style="background:#1f6f5f;"></div>
       <span class="tab-badge-sm">Cellulose CSP</span>
       <span class="tab-product-name">CelluloSil<sup>&#174;</sup></span>
@@ -466,6 +471,43 @@
       <span class="tab-product-name">CrownSil<sup>&#8482;</sup></span>
      </button>
     </div>
+
+    <!-- Polysaccharide overview (default active) -->
+    <div class="prod-tab-panel active" id="tab-polysaccharide" role="tabpanel">
+   <div class="product-line" id="polysaccharide">
+    <div class="product-line-header">
+     <div>
+      <h2>Polysaccharide Chiral Columns</h2>
+      <p>CellaChrom&#174; offers a comprehensive range of coated and immobilized chiral HPLC columns based on two major classes of chiral stationary phases: polysaccharide-based and crown ether&ndash;based columns.</p>
+     </div>
+     <span class="product-line-badge">CelluloSil&#174; &amp; AmyloSil&#174;</span>
+    </div>
+    <ul class="catalogue-points">
+     <li>CelluloSil&#174; and AmyloSil&#174; are the registered brand names for our cellulose-based and amylose-based columns, respectively.</li>
+     <li>Developed through long-term independent technology innovation, these columns deliver excellent separation performance, high theoretical plate numbers, and outstanding durability and reproducibility for long-term use.</li>
+    </ul>
+    <div class="series-cards">
+     <a class="series-card" href="chiral-columns.html#cellulosil">
+      <img src="images/CelluloSil-photo.png" alt="CelluloSil chiral HPLC columns">
+      <div>
+       <h3>CelluloSil&#174; <span aria-hidden="true">&rarr;</span></h3>
+       <p>Cellulose-based columns, fully compatible with Daicel CHIRALCEL&#174; / CHIRALPAK&#174; series. Available as coated (CelluloSil&#174;-A) and immobilized (CelluloSil&#174;-B) columns, from analytical to preparative scale.</p>
+      </div>
+     </a>
+     <a class="series-card" href="chiral-columns.html#amylosil">
+      <img src="images/AmyloSil-photo.jpg" alt="AmyloSil chiral HPLC columns">
+      <div>
+       <h3>AmyloSil&#174; <span aria-hidden="true">&rarr;</span></h3>
+       <p>Amylose-based columns, fully compatible with Daicel CHIRALCEL&#174; / CHIRALPAK&#174; series. Available as coated (AmyloSil&#174;-A) and immobilized (AmyloSil&#174;-B) columns, from analytical to preparative scale.</p>
+      </div>
+     </a>
+    </div>
+    <div class="series-types">
+     <div><strong>Coated type columns (A-series)</strong><p>Designed for normal-phase conditions, with superior separation performance compared to immobilized types. Recommended solvents include hexane, heptane and alcohols such as methanol, ethanol and isopropanol. THF, acetone and toluene must not be used.</p></div>
+     <div><strong>Immobilized type columns (B-series)</strong><p>Can be used under both normal-phase and reversed-phase conditions. Most solvents suitable for normal and reversed-phase chromatography can be used; strong acidic and basic solvents are restricted.</p></div>
+    </div>
+   </div>
+    </div><!-- /tab-polysaccharide panel -->
 
     <!-- AmyloSil Panel -->
     <div class="prod-tab-panel" id="tab-amylosil" role="tabpanel">
@@ -507,8 +549,8 @@
    </div>
     </div><!-- /tab-amylosil panel -->
 
-    <!-- CelluloSil Panel (default active) -->
-    <div class="prod-tab-panel active" id="tab-cellulosil" role="tabpanel">
+    <!-- CelluloSil Panel -->
+    <div class="prod-tab-panel" id="tab-cellulosil" role="tabpanel">
    <div class="product-line" id="cellulosil">
     <div class="product-line-header">
      <div>
@@ -551,11 +593,17 @@
    <div class="product-line" id="crownsil">
     <div class="product-line-header">
      <div>
-      <h2>CrownSil&#8482;</h2>
-      <p>Advanced crown acid-based chiral stationary phase with unique methyl functional group (2023). Exclusive to Cellachrom. Specialized for amino acids, aminoalcohols, and amines.</p>
+      <h2>CrownSil&#8482; Chiral Columns</h2>
+      <p>CrownSil&#8482; series columns provide exceptional separation ability for amino acids and amine-based compounds.</p>
      </div>
      <span class="product-line-badge crown">Crown Ether CSP</span>
     </div>
+    <ul class="catalogue-points">
+     <li>CrownSil&#8482; and CrownSil&#8482;-ME chiral columns are based on (+)- or (&minus;)-(18-crown-6)-2,3,11,12-tetracarboxylic acid.</li>
+     <li>The CrownSil&#8482; column was originally developed by Professor Myung-ho Hyun of Pusan National University and Professor Won-jae Lee of Chosun University, and is now commercialized and supplied to pharmaceutical companies worldwide.</li>
+     <li>CrownSil&#8482; ME is an N-methylated derivative of CrownSil&#8482;. It complements CrownSil&#8482; in separation capability, with similar basic mechanisms and solvent conditions.</li>
+     <li>Both CrownSil&#8482; and CrownSil&#8482;-ME offer excellent separation of natural and unnatural &alpha;-amino acids, &alpha;-amino esters, primary and secondary amine derivatives, &beta;-amino acids and aryl &alpha;-aminoketones &mdash; many of which are challenging to separate on conventional chiral stationary phases.</li>
+    </ul>
     <div style="margin-bottom:24px;">
      <img src="images/chiral-chromatogram.png" alt="CrownSil product family tree showing R(+), R(+) ME, S(-) and S(-) ME variants" style="max-width:720px;width:100%;border-radius:8px;border:1px solid var(--border);">
     </div>
@@ -662,7 +710,7 @@
    <div class="footer-nav-group">
     <h4>Products</h4>
     <ul>
-     <li><a href="chiral-columns.html#cellulosil">Polysaccharide Chiral Columns</a></li>
+     <li><a href="chiral-columns.html#polysaccharide">Polysaccharide Chiral Columns</a></li>
      <li><a href="chiral-columns.html#crownsil">CrownSil&#8482; Chiral Columns</a></li>
      <li><a href="general-columns.html">General HPLC Columns</a></li>
      <li><a href="guard-columns.html">Guard Columns</a></li>
