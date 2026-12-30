@@ -3170,3 +3170,8 @@ body { font-size: 1rem; }
  .cb-stem { height: 30px; }
  .cb-stem::after { content: ''; position: absolute; bottom: -10px; left: 50%; margin-left: -8px; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 12px solid var(--teal); }
 }
+
+/* Products page: Why Choose -> lineup -> chiral details, tighter spacing */
+.why-section { padding-bottom: 24px !important; }
+.why-section + .section { padding-top: 40px !important; padding-bottom: 32px !important; }
+.chiral-overview#chiral-overview { padding-top: 32px !important; }
