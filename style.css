@@ -3154,3 +3154,19 @@ body { font-size: 1rem; }
 }
 
 .category-links { margin: -16px auto 48px !important; }
+
+/* General HPLC: branching arrows from the intro to the two category cards */
+.cat-branch { position: relative; max-width: 1062px; height: 66px; margin: -26px auto 0; }
+.cb-stem { position: absolute; left: 50%; top: 0; width: 3px; height: 28px; margin-left: -1.5px; background: var(--teal); }
+.cb-stem::before { content: ''; position: absolute; top: -6px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 5px rgba(31,111,95,0.15); }
+.cb-bar { position: absolute; top: 28px; left: 24.5%; right: 24.5%; height: 3px; margin-left: -1.5px; background: var(--teal); }
+.cb-drop { position: absolute; top: 28px; bottom: 10px; width: 3px; margin-left: -1.5px; background: var(--teal); }
+.cb-left { left: 24.5%; } .cb-right { left: 75.5%; }
+.cb-drop::after { content: ''; position: absolute; bottom: -10px; left: 50%; margin-left: -8px; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 12px solid var(--teal); }
+.cat-branch + .category-links { margin-top: 6px !important; }
+@media (max-width: 767px) {
+ .cat-branch { height: 44px; margin-top: -24px; }
+ .cb-bar, .cb-drop { display: none; }
+ .cb-stem { height: 30px; }
+ .cb-stem::after { content: ''; position: absolute; bottom: -10px; left: 50%; margin-left: -8px; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 12px solid var(--teal); }
+}
