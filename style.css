@@ -3175,3 +3175,30 @@ body { font-size: 1rem; }
 .why-section { padding-bottom: 24px !important; }
 .why-section + .section { padding-top: 40px !important; padding-bottom: 32px !important; }
 .chiral-overview#chiral-overview { padding-top: 32px !important; }
+
+/* Products page: on-this-page jump bar */
+.page-jump { background: #fff; border-bottom: 1px solid var(--border); box-shadow: 0 4px 14px rgba(0,0,0,0.04); }
+.page-jump .container { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 10px; padding-top: 14px; padding-bottom: 14px; }
+.page-jump a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--border); color: var(--text); font-weight: 600; font-size: 0.92rem; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.page-jump a span { font-size: 0.72rem; font-weight: 700; color: var(--teal); letter-spacing: 0.05em; }
+.page-jump a:hover { background: var(--teal); border-color: var(--teal); color: #fff; }
+.page-jump a:hover span { color: #cfeee4; }
+@media (max-width: 767px) { .page-jump a { padding: 7px 12px; font-size: 0.82rem; } }
+
+/* Products page: section rhythm */
+.why-section { padding-top: 72px !important; padding-bottom: 72px !important; }
+.lineup-section { background: var(--light-bg); padding-top: 72px !important; padding-bottom: 72px !important; }
+.chiral-overview#chiral-overview { padding-top: 72px !important; padding-bottom: 72px !important; }
+
+/* Products page: chiral guide tabs */
+.guide-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 0 auto 28px; scroll-margin-top: 130px; }
+.guide-tab { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border: 1px solid var(--border); border-radius: 12px; background: #fff; color: var(--text); font: inherit; font-weight: 600; font-size: 0.98rem; cursor: pointer; transition: all 0.2s; }
+.guide-tab span { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: #e6f2ee; color: var(--teal); font-size: 0.8rem; font-weight: 700; }
+.guide-tab:hover { border-color: var(--teal); }
+.guide-tab.active { background: var(--teal); border-color: var(--teal); color: #fff; box-shadow: 0 8px 20px rgba(31,111,95,0.22); }
+.guide-tab.active span { background: #fff; }
+.guide-panel { display: none; }
+.guide-panel.active { display: block; animation: guideIn 0.3s ease; }
+@keyframes guideIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.guide-panel .overview-h4:first-child { margin-top: 0; }
+@media (max-width: 767px) { .guide-tab { width: 100%; justify-content: flex-start; } }

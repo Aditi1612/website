@@ -592,3 +592,23 @@ function showToast(msg) {
  }, 4000);
 }
 
+
+// Products page: chiral column guide tabs (Coated vs Immobilized / Stationary Phases / Cross-Reference)
+(() => {
+ const tabs = document.querySelectorAll('.guide-tab');
+ if (!tabs.length) return;
+ const show = id => {
+  const panel = document.getElementById(id);
+  if (!panel || !panel.classList.contains('guide-panel')) return false;
+  document.querySelectorAll('.guide-panel').forEach(p => p.classList.toggle('active', p === panel));
+  tabs.forEach(b => { const on = b.dataset.guide === id; b.classList.toggle('active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+  return true;
+ };
+ tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.guide)));
+ const fromHash = () => {
+  const id = location.hash.replace('#', '');
+  if (id && show(id)) setTimeout(() => document.querySelector('.guide-tabs').scrollIntoView({ block: 'start' }), 0);
+ };
+ fromHash();
+ window.addEventListener('hashchange', fromHash);
+})();
