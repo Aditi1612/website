@@ -471,27 +471,44 @@ if (slider) {
  start();
 }
 
-// Chiral page tabs (CelluloSil / AmyloSil / CrownSil). Nav links use #cellulosil, #amylosil, #crownsil.
+// Chiral page tabs: two families (Polysaccharide, CrownSil), each with sub-tabs.
+// Links: #polysaccharide, #cellulosil, #amylosil, #crownsil-family, #crownsil, #crownsil-me
 const prodTabBtns = document.querySelectorAll('.prod-tab-btn');
 if (prodTabBtns.length) {
+ const setSelected = (btn, on) => { btn.classList.toggle('active', on); btn.setAttribute('aria-selected', on ? 'true' : 'false'); };
+ const activateFamily = panel => {
+  document.querySelectorAll('.prod-tab-panel').forEach(p => p.classList.toggle('active', p === panel));
+  prodTabBtns.forEach(b => setSelected(b, 'tab-' + b.dataset.tab === panel.id));
+ };
+ const activateSub = panel => {
+  const family = panel.closest('.prod-tab-panel');
+  family.querySelectorAll('.sub-tab-panel').forEach(p => p.classList.toggle('active', p === panel));
+  family.querySelectorAll('.sub-tab-btn').forEach(b => setSelected(b, 'tab-' + b.dataset.sub === panel.id));
+  activateFamily(family);
+ };
+ // Returns true when the id names a family or sub-tab and it was opened
  const activateProdTab = id => {
-  prodTabBtns.forEach(b => {
-   const on = b.dataset.tab === id;
-   b.classList.toggle('active', on);
-   b.setAttribute('aria-selected', on ? 'true' : 'false');
-  });
-  document.querySelectorAll('.prod-tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + id));
+  const el = document.getElementById('tab-' + id);
+  if (!el) return false;
+  if (el.classList.contains('sub-tab-panel')) activateSub(el);
+  else if (el.classList.contains('prod-tab-panel')) activateFamily(el);
+  else return false;
+  return true;
  };
  const fromHash = smooth => {
   const id = location.hash.replace('#', '');
-  if (!id || !document.getElementById('tab-' + id)) return;
-  activateProdTab(id);
+  if (!id || !activateProdTab(id)) return;
   const target = document.getElementById('product-tabs');
   if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }));
  };
  prodTabBtns.forEach(btn => btn.addEventListener('click', () => {
   activateProdTab(btn.dataset.tab);
   history.replaceState(null, '', '#' + btn.dataset.tab);
+  markActiveNav();
+ }));
+ document.querySelectorAll('.sub-tab-btn').forEach(btn => btn.addEventListener('click', () => {
+  activateProdTab(btn.dataset.sub);
+  history.replaceState(null, '', '#' + btn.dataset.sub);
   markActiveNav();
  }));
  fromHash(false);
