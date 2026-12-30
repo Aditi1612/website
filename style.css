@@ -3005,3 +3005,23 @@ body { font-size: 1rem; }
  .main-nav > ul > li > a::after { left: 7px; right: 7px; }
  .main-nav .arrow { margin-left: 2px; }
 }
+
+/* Product cards: whole card opens the family page; each chip opens its own tab/section */
+.prod-tile, .kr-product-card { position: relative; cursor: pointer; }
+.prod-tile-link, .kr-product-link { color: inherit; text-decoration: none; }
+.prod-tile-link::after, .kr-product-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.prod-tile-name .prod-tile-link { color: #fff; }
+.prod-models a, .kr-product-body ul a { position: relative; z-index: 2; color: inherit; text-decoration: none; }
+.prod-models li { padding: 0; }
+.prod-models a { display: inline-block; padding: 4px 13px; border-radius: 100px; transition: background 0.2s, color 0.2s; }
+.prod-models a:hover, .prod-models a:focus-visible { background: var(--teal); color: #fff; }
+.kr-product-body ul a:hover, .kr-product-body ul a:focus-visible { color: var(--teal); text-decoration: underline; }
+.prod-tile-link:focus-visible, .kr-product-link:focus-visible { outline: none; }
+.prod-tile:focus-within, .kr-product-card:focus-within { box-shadow: 0 0 0 3px rgba(31,111,95,0.35); }
+
+/* Chiral page: the three product pictures open their tab */
+.trio-link { display: block; color: inherit; text-decoration: none; }
+.trio-link figure { transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s; }
+.trio-link:hover figure, .trio-link:focus-visible figure { border-color: var(--teal); box-shadow: 0 12px 30px rgba(31,111,95,0.15); transform: translateY(-4px); }
+.trio-link figcaption span { display: inline-block; transition: transform 0.2s; }
+.trio-link:hover figcaption span { transform: translateX(4px); }
