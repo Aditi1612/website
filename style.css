@@ -3220,3 +3220,14 @@ body { font-size: 1rem; }
  .page-jump a { padding: 7px 14px 7px 7px; font-size: 0.82rem; }
  .page-jump a span { width: 24px; height: 24px; }
 }
+
+/* Guard columns page (catalogue p.27) */
+.guard-points { list-style: none; padding: 0; margin: 0 0 18px; }
+.guard-points li { position: relative; padding-left: 22px; margin-bottom: 8px; color: var(--text); }
+.guard-points li::before { content: ''; position: absolute; left: 4px; top: 0.6em; width: 8px; height: 8px; border-radius: 2px; background: var(--teal); }
+.guard-figure { margin: 18px 0 0; background: #f3f6f5; border-radius: 14px; padding: 12px; text-align: center; }
+.guard-figure img { max-width: 100%; max-height: 240px; object-fit: contain; }
+.guard-table td:nth-child(2) { font-family: Consolas, monospace; font-size: 0.92rem; }
+.guard-note { margin-top: 14px; font-size: 0.88rem; color: var(--text-light); }
+.guard-note a { color: var(--teal); font-weight: 600; }
+.guard-figure img { display: block; margin: 0 auto; }
